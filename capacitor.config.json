@@ -1,0 +1,18 @@
+{
+  "appId": "app.rakshati",
+  "appName": "Rakshati",
+  "webDir": "dist-android",
+  "server": {
+    "appStartPath": "/app/index.html"
+  },
+  "android": {
+    "useLegacyBridge": true,
+    "appendUserAgent": "Rakshati/0.1",
+    "backgroundColor": "#0F1115"
+  },
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK"
+    }
+  }
+}

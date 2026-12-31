@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rakshati",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "not_found_handling": "none", "run_worker_first": ["/api/*"] },
+  "durable_objects": { "bindings": [{ "name": "JOURNEYS", "class_name": "Journey" }] },
+  // SQLite-backed Durable Objects are the kind included in the Workers free plan.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Journey"] }],
+  "ratelimits": [
+    { "name": "CREATE_LIMIT", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } },
+    { "name": "EXPAND_LIMIT", "namespace_id": "1002", "simple": { "limit": 20, "period": 60 } }
+  ],
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": { "OVERDUE_GRACE_MS": "300000" }
+}

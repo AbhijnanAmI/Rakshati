@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Rakshati</string>
+    <string name="title_activity_main">Rakshati</string>
+    <string name="package_name">app.rakshati</string>
+    <string name="custom_url_scheme">app.rakshati</string>
+    <string name="capacitor_background_geolocation_notification_channel_name">Live location sharing</string>
+    <string name="capacitor_background_geolocation_notification_icon">drawable/ic_tracking</string>
+    <string name="capacitor_background_geolocation_notification_color">#4285F4</string>
+</resources>
